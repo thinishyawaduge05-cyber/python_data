@@ -1,0 +1,21 @@
+# read_demo.py
+
+# This script reads the contents of 'file.txt' and prints them
+
+def main():
+    try:
+        # Open the file in read mode
+        with open("file.txt", "r") as file:
+            print("Reading file contents...\n")
+            
+            # Read the entire file content
+            content = file.read()
+            
+            # Print the content
+            print(content)
+            
+    except FileNotFoundError:
+        print("Error: 'file.txt' not found. Please make sure the file exists.")
+
+if __name__ == "__main__":
+    main()
